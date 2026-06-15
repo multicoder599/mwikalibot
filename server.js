@@ -138,7 +138,7 @@ const mainMenu = new InlineKeyboard()
     .text("❤CELEBRITY LEAKS💦📺", "cat_4").row()
     .text("💎ALL OF THE ABOVE❤💎", "cat_all").row()
     .text("👤 My Account", "my_account").row()
-    .url("💬 Support ↗️", "https://t.me/zackvibes").row()
+    .url("💬 Support ↗️", "https://t.me/nairocitaadmin").row()
     .text("ℹ️ About", "about")
     .text("📋 Menu", "menu");
 
@@ -564,7 +564,7 @@ app.post('/api/megapay/webhook', async (req, res) => {
 
         const linkMenu = new InlineKeyboard()
             .url(`🔗 JOIN ${md(transaction.category)} 🔗`, invite.invite_link).row()
-            .url("💬 Support ↗️", "https://t.me/zackvibes");
+            .url("💬 Support ↗️", "https://t.me/nairocitaadmin");
 
         await bot.api.sendMessage(transaction.chatId, successText, {
             reply_markup: linkMenu,
